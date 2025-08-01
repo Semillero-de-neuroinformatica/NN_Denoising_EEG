@@ -1,0 +1,5 @@
+database_path: "data/processed/signals/"
+eeg_path: "data/raw/"
+subfolders: ["train", "test", "validation"]
+eeg_sizes: [2380,510,510]
+

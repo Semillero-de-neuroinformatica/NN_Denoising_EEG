@@ -1,0 +1,4 @@
+sampling_frequency: 1024
+window_size: 512
+hop_size: 8
+gaussian_std: 0.8

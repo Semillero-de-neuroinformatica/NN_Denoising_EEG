@@ -1,0 +1,24 @@
+paths:
+  model_dir: "data/processed/models/"
+  log_dir: "logs/training_logs"
+
+training:
+  lr: 0.0001
+  epochs: 100
+  batch_size: 32
+  loss: "mse"
+  k_folds: 5
+  early_stopping_patience: 10
+  optimizer: "adam"
+  seed: 42
+
+mlflow:
+  tracking_uri: "http://127.0.0.1:8080"
+  experiment_name: "Denoising Autoencoder - Fourier Signal"
+  model_name: "Autoencoder Fourier 1 armonic"
+  tags:
+    framework: "tensorflow"
+    model_type: "autoencoder"
+    input_shape: [10000, 33, 268]
+    output_shape: [10000, 33, 268]
+  model_version: 1.0.1

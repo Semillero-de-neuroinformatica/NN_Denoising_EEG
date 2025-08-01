@@ -1,0 +1,6 @@
+model_path:
+  real: "data/processed/models/best_model_real.keras"
+  imag: "data/processed/models/best_model_imag.keras"
+mlflow_uris:
+  imag_uri: 'runs:/f6a1a7265bca4d69bf9034e7aadf0cd8/model'
+  real_uri: 'runs:/76859eb301304286aef2c37c69acec99/model'

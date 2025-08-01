@@ -1,0 +1,11 @@
+numpy==2.0.2
+mne==1.9.0
+mne-bids==0.16.0
+mne-icalabel==0.7.0
+pyyaml==6.0.2
+tensorflow[and-cuda]==2.14.0
+mlflow==2.4.0
+
+## Running local tracking server
+# pip install mlflow[extras]
+# mlflow server --host 127.0.0.1 --port 5000 --backend-store-uri sqlite:///mlruns.db 

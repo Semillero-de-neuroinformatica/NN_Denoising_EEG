@@ -1,0 +1,16 @@
+# params.yaml
+sampling_frequency: 1024
+duration: 2
+# parámetros de la serie de Fourier:
+fundamental_freq: 5.0        # frecuencia base f₀ en Hz
+num_terms: 1               # número de armónicos N
+coeff_range:                 # [aₙ,bₙ] y [bₙ] uniformes en este rango
+  - -1.0
+  -  1.0
+# ruido gaussiano
+noise_mean: 0
+noise_std: 0.5
+
+# parametros artefactos
+max_gain_eog : 10
+max_gain_emg : 0.001
